@@ -7,11 +7,14 @@ Projects made during hackathons, game jams and coding contests, sorted by year.
 <table>
 <tr>
 <td align="center" width="50%"><a href="https://www.youtube.com/watch?v=PwWfGdvr6NI"><img src="https://img.youtube.com/vi/PwWfGdvr6NI/hqdefault.jpg" alt="Museomix 2021 — staircase projection" width="360"></a><br><sub>Museomix 2021 · Archimix</sub></td>
-<td align="center" width="50%"><a href="2023-thegame/"><img src=".assets/thegame-runner.png" alt="TheGame — Runner mode" width="360"></a><br><sub>TheGame · Runner mode</sub></td>
+<td align="center" width="50%"><a href="2023-thegame/"><img src="https://raw.githubusercontent.com/Tux-Inc/TheGame/main/.github/screenshots/runner.png" alt="TheGame — Runner mode" width="360"></a><br><sub>TheGame · Runner mode</sub></td>
 </tr>
 <tr>
+<td align="center"><a href="2024-springjam/"><img src=".assets/springjam-lobby.png" alt="SpringJam — lobby" width="360"></a><br><sub>SpringJam · lobby</sub></td>
 <td align="center"><a href="2024-gif/"><img src="https://raw.githubusercontent.com/AlexandreDFM/GIF_2024/main/docs/screenshots/landing.jpg" alt="Eumag — landing page" width="360"></a><br><sub>GIF 2024 · Eumag 🥇</sub></td>
-<td align="center"><a href="2026-codecontest/"><img src="2026-codecontest/docs/img/example3.svg" alt="CodeContest — circles covered by polygons" width="260"></a><br><sub>CodeContest · circles covered by polygons</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="2026-codecontest/"><img src="2026-codecontest/docs/img/example3.svg" alt="CodeContest — circles covered by polygons" width="260"></a><br><sub>CodeContest · circles covered by polygons</sub></td>
 </tr>
 </table>
 
