@@ -23,3 +23,7 @@ git submodule update --init
 ```
 
 `2024-springjam/` and `2025-ladriftance/` point to private repositories: they are only available with access to them.
+
+## License
+
+MIT — see [LICENSE](LICENSE). It covers the folders imported into this repository (`2021-museomix/`, `2026-codecontest/`); each submodule keeps the license of its own repository.
