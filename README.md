@@ -14,7 +14,8 @@ Projects made during hackathons, game jams and coding contests, sorted by year.
 <td align="center"><a href="2024-gif/"><img src="https://raw.githubusercontent.com/AlexandreDFM/GIF_2024/main/docs/screenshots/landing.jpg" alt="Eumag — landing page" width="360"></a><br><sub>GIF 2024 · Eumag 🥇</sub></td>
 </tr>
 <tr>
-<td align="center" colspan="2"><a href="2026-codecontest/"><img src="2026-codecontest/docs/img/example3.svg" alt="CodeContest — circles covered by polygons" width="260"></a><br><sub>CodeContest · circles covered by polygons</sub></td>
+<td align="center"><a href="2025-ladriftance/"><img src=".assets/ladriftance-drive.gif" alt="La Driftance — drifting through the funfair" width="360"></a><br><sub>La Driftance · drifting through the funfair</sub></td>
+<td align="center"><a href="2026-codecontest/"><img src="2026-codecontest/docs/img/example3.svg" alt="CodeContest — circles covered by polygons" width="260"></a><br><sub>CodeContest · circles covered by polygons</sub></td>
 </tr>
 </table>
 
