@@ -20,7 +20,7 @@ The same problem was solved several times, from a single bounding rectangle to c
 | [`cpp/main.cpp`](cpp/main.cpp) | C++ | Clusters of circles, one rectangle or convex hull per cluster |
 | [`cpp/better.cpp`](cpp/better.cpp) | C++ | Clusters + convex hull simplified with Douglas–Peucker |
 | [`cpp/new.cpp`](cpp/new.cpp) | C++ | Same, with an extra pass that optimises polygon vertices |
-| [`cpp/gianni-better.cpp`](cpp/gianni-better.cpp) | C++ | Same pipeline + minimum-area oriented rectangle, by [Gianni Tuero (@xJundo)](https://github.com/xJundo) |
+| [`cpp/gianni-better.cpp`](cpp/gianni-better.cpp) | C++ | Same pipeline + minimum-area oriented rectangle: version shared for testing by [Gianni Tuero (@xJundo)](https://github.com/xJundo) |
 | [`haskell/solution.hs`](haskell/solution.hs) | Haskell | Port of the full pipeline (clusters, convex hull, Douglas–Peucker, oriented rectangle) |
 
 ## Result
@@ -51,4 +51,4 @@ Samples (`docs/sample/`) are examples 2 and 3 of the statement: `inputN.txt` wit
 
 ## Credits
 
-- [Gianni Tuero (@xJundo)](https://github.com/xJundo) — `cpp/gianni-better.cpp`
+- [Gianni Tuero (@xJundo)](https://github.com/xJundo) shared a version, `cpp/gianni-better.cpp`, to test against.
