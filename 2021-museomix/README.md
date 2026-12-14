@@ -24,3 +24,7 @@ python3 ProjectionVideo.py   # replace NameOfTheFile.mp4 with the video to proje
 
 - [Escalier / Staircase](https://www.youtube.com/watch?v=PwWfGdvr6NI)
 - [Plafond / Ceiling](https://www.youtube.com/watch?v=vfvvTkGQxo0)
+
+## Team / Équipe
+
+Archimix: [@AlexandreDFM](https://github.com/AlexandreDFM), [@QuentinBriand](https://github.com/QuentinBriand) (Techdivers).

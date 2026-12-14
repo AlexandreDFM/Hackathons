@@ -19,7 +19,7 @@ Projects made during hackathons, game jams and coding contests, sorted by year.
 
 | Year | Event | Project | Stack | Team | Folder |
 |---|---|---|---|---|---|
-| 2021 | Museomix 2021 — Espace de l'Art Concret, Mouans-Sartoux | **Archimix**: video projections mixing the museum's present with its past as a castle | Python, Raspberry Pi | Archimix | [`2021-museomix/`](2021-museomix/) |
+| 2021 | Museomix 2021 — Espace de l'Art Concret, Mouans-Sartoux | **Archimix**: video projections mixing the museum's present with its past as a castle | Python, Raspberry Pi | [@AlexandreDFM](https://github.com/AlexandreDFM), [@QuentinBriand](https://github.com/QuentinBriand) (Techdivers) | [`2021-museomix/`](2021-museomix/) |
 | 2023 | Epitech Game Jam, Nice | **TheGame**: 2D arena and runner game | C++, SFML | [@lionelrs](https://github.com/lionelrs), [@AlexandreDFM](https://github.com/AlexandreDFM), [@cram0](https://github.com/cram0), [@Livoooo](https://github.com/Livoooo), [@frenchkiwi](https://github.com/frenchkiwi) | [`2023-thegame/`](2023-thegame/) (submodule) |
 | 2024 | Spring Jam | **SpringJam**: a game about moms | Godot, GDScript | [@AlexandreDFM](https://github.com/AlexandreDFM), [@maximepitech](https://github.com/maximepitech), [@frenchkiwi](https://github.com/frenchkiwi) | [`2024-springjam/`](2024-springjam/) (submodule, private) |
 | 2024 | GIF 2024 Global Innovator Hackathon — Daegu (🥇 first place) | **Eumag**: a cappella voice platform | TypeScript | [@LLEJAILLE](https://github.com/LLEJAILLE), [@AntoineZK](https://github.com/AntoineZK), [@AlexandreDFM](https://github.com/AlexandreDFM) | [`2024-gif/`](2024-gif/) (submodule) |
