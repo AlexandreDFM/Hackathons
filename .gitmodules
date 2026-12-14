@@ -4,3 +4,9 @@
 [submodule "2025-ladriftance"]
 	path = 2025-ladriftance
 	url = https://github.com/AlexandreDFM/LaDriftance.git
+[submodule "2023-thegame"]
+	path = 2023-thegame
+	url = https://github.com/Tux-Inc/TheGame.git
+[submodule "2024-springjam"]
+	path = 2024-springjam
+	url = https://github.com/Tux-Inc/SpringJam.git
