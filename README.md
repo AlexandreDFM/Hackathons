@@ -6,7 +6,7 @@ Projects made during hackathons, game jams and coding contests, sorted by year.
 |---|---|---|---|---|
 | 2021 | Museomix 2021 — Musée d'Art Concret, Mouans-Sartoux | **Archimix**: video projections mixing the museum's present with its past as a castle | Python, Nuxt | [`2021-museomix/`](2021-museomix/) |
 | 2024 | GIF 2024 Global Innovator Hackathon — Daegu (🥇 first place) | **Eumag**: a cappella voice platform | TypeScript | [`2024-gif/`](2024-gif/) (submodule) |
-| 2025 | Game jam | **La Driftance**: arcade horror drift game in a haunted funfair | Unity, C# | [`2025-ladriftance/`](2025-ladriftance/) (submodule) |
+| 2025 | Hackathon | **La Driftance**: arcade horror drift game in a haunted funfair | Unity, C# | [`2025-ladriftance/`](2025-ladriftance/) (submodule) |
 | 2026 | Coding contest | **CodeContest**: competitive programming solutions | C, C++, Haskell | [`2026-codecontest/`](2026-codecontest/) |
 
 ## Organisation
