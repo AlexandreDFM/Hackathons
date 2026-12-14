@@ -1,0 +1,6 @@
+[submodule "2024-gif"]
+	path = 2024-gif
+	url = https://github.com/AlexandreDFM/GIF_2024.git
+[submodule "2025-ladriftance"]
+	path = 2025-ladriftance
+	url = https://github.com/AlexandreDFM/LaDriftance.git
