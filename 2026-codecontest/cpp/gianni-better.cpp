@@ -1,3 +1,4 @@
+// Author: Gianni Tuero (https://github.com/xJundo)
 /*******
 * Read input from cin
 * Use cout << ... to output your result to STDOUT.

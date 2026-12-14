@@ -1,3 +1,8 @@
+# Résultat de l’évaluation
+
+Sortie brute de la plateforme pour la soumission enregistrée (11 jeux de données, score total **4 498 057**).
+
+```text
 *********************************************
        Message d'évaluation
 *********************************************
@@ -83,3 +88,5 @@ Score 9: 341696.06699967576
 Score 10: 30408.752698234657
 Score 11: 749328.8437292434
 Score total :  4498056.79969997
+
+```

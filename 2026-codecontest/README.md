@@ -1,169 +1,54 @@
-# CodeContest
+# CodeContest — covering circles with polygons
 
-A collection of competitive programming solutions in multiple languages (C, C++, and Haskell). This repository contains various implementations and optimizations for algorithm problems.
+🇬🇧 Solutions to an optimisation exercise from an online coding contest (May 2026). Given `N` circles and a budget of `S` segments, output simple polygons that contain every circle while keeping the total polygon area as small as possible. The score is `circle area / polygon area`, normalised to 1 000 000.
 
-## 📋 Repository Structure
+🇫🇷 Solutions d'un exercice d'optimisation d'un concours de programmation en ligne (mai 2026). À partir de `N` cercles et d'un budget de `S` segments, il faut produire des polygones simples qui contiennent tous les cercles avec l'aire totale la plus petite possible. Le score vaut `aire des cercles / aire des polygones`, ramené sur 1 000 000.
 
-```
-CodeContest/
-├── c/                   # C language implementations
-│   ├── solution.c       # Main C solution
-│   ├── better.c         # Improved C version
-│   ├── better-c.c       # Enhanced C variant
-│   ├── fast.c           # Performance-optimized version
-│   ├── optimized.c      # Highly optimized implementation
-│   ├── gianni-better.c  # Alternative implementation
-│   └── c_version/       # C version with custom library
-│       ├── main.c       # Entry point
-│       └── libisograd.h # Custom library header
-├── cpp/                 # C++ language implementations
-│   ├── main.cpp         # Main C++ solution
-│   ├── better.cpp       # Improved C++ version
-│   └── new.cpp          # Alternative C++ implementation
-├── haskell/             # Haskell language implementation
-│   └── solution.hs      # Haskell solution
-├── docs/                # Documentation and test data
-│   ├── RESULT.md        # Results and benchmarks
-│   ├── NOTICE.md        # Project notices
-│   └── sample/          # Test data
-│       ├── input1.txt
-│       ├── input2.txt
-│       ├── output1.txt
-│       └── output2.txt
-└── .gitignore
+<p align="center"><img src="docs/img/example3.svg" alt="Example 3: five circles covered by two polygons" width="360"></p>
 
-```
+Full statement (French) with examples: [`docs/NOTICE.md`](docs/NOTICE.md).
 
-## 🚀 Getting Started
+## Solutions
 
-### C Solutions
+The same problem was solved several times, from a single bounding rectangle to clustering and polygon simplification.
 
-#### Compilation
-```bash
-cd c/
+| File | Language | Approach |
+|---|---|---|
+| [`c/solution.c`](c/solution.c) | C | One axis-aligned bounding rectangle around every circle |
+| [`c/better.c`](c/better.c), [`c/better-c.c`](c/better-c.c), [`c/fast.c`](c/fast.c), [`c/optimized.c`](c/optimized.c) | C | Greedy: tight rectangles around the largest isolated circles, then one bounding rectangle for the remaining ones |
+| [`c/c_version/main.c`](c/c_version/main.c) | C | Copy of `better-c.c` with its stub header |
+| [`cpp/main.cpp`](cpp/main.cpp) | C++ | Clusters of circles, one rectangle or convex hull per cluster |
+| [`cpp/better.cpp`](cpp/better.cpp) | C++ | Clusters + convex hull simplified with Douglas–Peucker |
+| [`cpp/new.cpp`](cpp/new.cpp) | C++ | Same, with an extra pass that optimises polygon vertices |
+| [`cpp/gianni-better.cpp`](cpp/gianni-better.cpp) | C++ | Same pipeline + minimum-area oriented rectangle, by [Gianni Tuero (@xJundo)](https://github.com/xJundo) |
+| [`haskell/solution.hs`](haskell/solution.hs) | Haskell | Port of the full pipeline (clusters, convex hull, Douglas–Peucker, oriented rectangle) |
 
-# Simple compilation
-gcc -o solution solution.c
-gcc -O2 -o fast fast.c        # Optimized compilation
-gcc -O3 -o optimized optimized.c  # Maximum optimization
+## Result
 
-# With custom library
-gcc -o c_version c_version/main.c
+The recorded submission scored **4 498 057** over the 11 datasets of the platform: see [`docs/RESULT.md`](docs/RESULT.md).
+
+## Build and run
+
+The contest platform provided its own headers. `c/c_version/libisograd.h` is an empty stand-in for the C one.
+
+```sh
+# C
+gcc -O2 -Ic/c_version -o solution c/solution.c -lm
+./solution < docs/sample/input1.txt
+
+# C++ (main.cpp only needs an empty exercise.hpp)
+mkdir -p stub && touch stub/exercise.hpp
+g++ -std=c++17 -O2 -Istub -o solution cpp/main.cpp
+./solution < docs/sample/input1.txt
+
+# Haskell
+runhaskell haskell/solution.hs < docs/sample/input1.txt
 ```
 
-#### Running
-```bash
-./solution < ../docs/sample/input1.txt
-./fast < ../docs/sample/input1.txt
-./optimized < ../docs/sample/input1.txt
-```
+`cpp/better.cpp`, `cpp/new.cpp` and `cpp/gianni-better.cpp` plug into the platform's `ContestExerciseImpl` class and only build inside the contest environment.
 
-### C++ Solutions
+Samples (`docs/sample/`) are examples 2 and 3 of the statement: `inputN.txt` with a valid `outputN.txt`.
 
-#### Compilation
-```bash
-cd cpp/
+## Credits
 
-# Standard compilation
-g++ -o solution main.cpp
-g++ -O2 -o solution main.cpp  # Optimized
-g++ -O3 -std=c++17 -o solution main.cpp  # Max optimization with C++17
-```
-
-#### Running
-```bash
-./solution < ../docs/sample/input1.txt
-```
-
-### Haskell Solution
-
-#### Compilation & Running
-```bash
-cd haskell/
-
-# Using GHC
-ghc -O2 solution.hs
-./solution < ../docs/sample/input1.txt
-
-# Or directly with runhaskell
-runhaskell solution.hs < ../docs/sample/input1.txt
-```
-
-## 📊 Solutions Overview
-
-| Language | Files | Variants | Status |
-|----------|-------|----------|--------|
-| **C** | 8 | Multiple optimization levels | ✅ Complete |
-| **C++** | 3 | Standard, improved, alternative | ✅ Complete |
-| **Haskell** | 1 | Functional approach | ✅ Complete |
-
-## 🔍 Solution Descriptions
-
-### C Implementations
-- **solution.c**: Base implementation following standard C practices
-- **better.c**: Improved version with better algorithm efficiency
-- **better-c.c**: Enhanced variant with additional optimizations
-- **fast.c**: Performance-focused version with speed optimizations
-- **optimized.c**: Highly optimized for competitive programming
-- **gianni-better.c**: Alternative approach by contributor Gianni
-- **c_version/**: Modular version using custom library (libisograd.h)
-
-### C++ Implementations
-- **main.cpp**: Primary C++ solution with standard library utilities
-- **better.cpp**: Improved version leveraging C++ features
-- **new.cpp**: Modern C++ approach (possibly C++11/17 features)
-
-### Haskell Implementation
-- **solution.hs**: Functional programming approach to the problem
-
-## 📈 Performance Notes
-
-For competitive programming, typically:
-- **C**: Use `-O2` or `-O3` flags for optimal performance
-- **C++**: Use `-O2` with `std=c++17` for best results
-- **Haskell**: Use `-O2` flag during compilation
-
-## 📝 Test Data
-
-Sample test cases are located in `docs/sample/`:
-- `input1.txt` and `input2.txt`: Input test cases
-- `output1.txt` and `output2.txt`: Expected outputs
-
-## 📄 Additional Documentation
-
-- **RESULT.md**: Contains results, benchmarks, and performance comparisons
-- **NOTICE.md**: Project notices and important information
-
-## 🛠️ Development Notes
-
-All solutions have been organized and versioned with semantic commits for easy tracking of changes and improvements across different language implementations.
-
-### Recent Changes
-- Organized solutions by programming language
-- Created modular structure for better navigation
-- Added comprehensive documentation
-- Implemented proper Git versioning with conventional commits
-
-## 📌 Version Control
-
-Commit history is organized by feature:
-- `feat(c)`: C language solutions
-- `feat(cpp)`: C++ language solutions
-- `feat(haskell)`: Haskell language solution
-- `docs`: Documentation and test data
-- `chore`: Configuration and maintenance
-
-## 👨‍💻 Usage Tips
-
-1. **For quick testing**: Use a basic version first (`solution.c`, `main.cpp`, `solution.hs`)
-2. **For optimization**: Try `optimized.c` or compile with `-O3` flags
-3. **For learning**: Compare different implementations in the same language
-4. **For benchmarking**: Check `docs/RESULT.md` for performance metrics
-
-## 📖 License
-
-See NOTICE.md for project information and licensing details.
-
----
-
-**Happy coding and good luck in competitions!** 🎯
+- [Gianni Tuero (@xJundo)](https://github.com/xJundo) — `cpp/gianni-better.cpp`
